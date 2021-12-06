@@ -4,8 +4,8 @@ Features :
 * Purchases & Payments
 * Fixed Assets 
 * Cash & & Bank
-* Bank Transaction
 
+    Bank Transaction
     Expenses
     Bank Accounts
 
