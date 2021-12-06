@@ -5,9 +5,9 @@ Features :
 * Fixed Assets 
 * Cash & & Bank
 
-    Bank Transaction
-    Expenses
-    Bank Accounts
+    Bank Transaction <br>
+    Expenses <br>
+    Bank Accounts <br>
 
 * Suppliers
 * Employees
